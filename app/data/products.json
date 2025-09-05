@@ -1,0 +1,34 @@
+[
+    {
+      "id": 1,
+      "name": "Manuka Gold",
+      "description": "Rich, potent flavor with natural wellness benefits from New Zealand's pristine landscapes.",
+      "price": 3000,
+      "image": "/images/honey.jpg",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Wildflower Blossom",
+      "description": "A light and aromatic blend from local wildflowers, perfect for everyday sweetness.",
+      "price": 2500,
+      "image": "/images/honey.jpg",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Acacia Delight",
+      "description": "Smooth and mild with a delicate floral taste that melts on your tongue.",
+      "price": 3000,
+      "image": "/images/honey.jpg",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Raw Forest Honey",
+      "description": "Unfiltered and unpasteurized honey straight from deep forest hives.",
+      "price": 3000,
+      "image": "/images/honey.jpg",
+      "featured": true
+    }
+  ]
